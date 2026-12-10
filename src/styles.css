@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Prompt", "Sarabun", system-ui, -apple-system, sans-serif;
+  --font-sans: "Sarabun", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: "Sarabun", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-editorial, .font-display {
+    font-family: "Prompt", "Sarabun", system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Teacher KMS · นางสาวพัชรา ทาเอื้อ - โรงเรียนนครสวรรค์ Component CSS */
+@layer components {
+  .kms-card {
+    background-color: #ffffff;
+    border: 1px solid #e2cce9;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 2px 8px -2px rgba(116, 43, 144, 0.08);
+  }
+
+  .kms-card-header {
+    background: linear-gradient(90deg, #551d6b 0%, #742b90 55%, #8f3eb0 100%);
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+  }
+
+  .kms-timetable-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8125rem;
+    text-align: center;
+  }
+
+  .kms-timetable-table thead tr {
+    background-color: #f6eff9;
+    border-bottom: 1px solid #e2cce9;
+    color: #551d6b;
+    font-family: "Prompt", "Sarabun", system-ui, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .kms-timetable-table th {
+    padding: 0.6rem 0.25rem;
+    white-space: nowrap;
+  }
+
+  .kms-timetable-table tbody tr {
+    border-bottom: 1px solid #f6eff9;
+    transition: background-color 150ms ease;
+  }
+
+  .kms-timetable-table tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  .kms-timetable-table tbody tr:hover {
+    background-color: #fbf7fd;
+  }
+
+  .kms-timetable-table td {
+    padding: 0.7rem 0.25rem;
+    vertical-align: middle;
+  }
+
+  .kms-slot-badge {
+    display: inline-block;
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.625rem;
+    background-color: #f6eff9;
+    border: 1px solid #e2cce9;
+    color: #742b90;
+    font-family: "Prompt", "Sarabun", system-ui, sans-serif;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .kms-slot-plc {
+    display: inline-block;
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.625rem;
+    background-color: #551d6b;
+    color: #ffffff;
+    font-family: "Prompt", "Sarabun", system-ui, sans-serif;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .kms-slot-empty {
+    color: #a996b8;
+    font-weight: 500;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

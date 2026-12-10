@@ -1,0 +1,6 @@
+{
+  "name": "ระบบ KM ครูพัชรา ทาเอื้อ · โรงเรียนนครสวรรค์",
+  "description": "ระบบสารสนเทศเพื่อการบริหารจัดการองค์ความรู้ (Knowledge Management) ของนางสาวพัชรา ทาเอื้อ กลุ่มสาระการเรียนรู้สังคมศึกษา ศาสนาและวัฒนธรรม โรงเรียนนครสวรรค์ พร้อมโค้ดส่งออกสำหรับ Google Sites",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
